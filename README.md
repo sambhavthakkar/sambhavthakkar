@@ -44,15 +44,15 @@ export const sambhav = {
 <sub>SIGNAL</sub>
 
 <div align="center">
-  <img src="stats-strip.svg?v=160" alt="Contributions, commits, streak, rank" width="100%" />
+  <img src="stats-strip.svg?v=161" alt="Contributions, commits, streak, rank" width="100%" />
   <br />
-  <img src="github-stats.svg?v=160" height="158" alt="GitHub stats" />
-  <img src="streak.svg?v=160" height="158" alt="GitHub streak" />
+  <img src="github-stats.svg?v=161" height="158" alt="GitHub stats" />
+  <img src="streak.svg?v=161" height="158" alt="GitHub streak" />
   <br />
-  <img src="contrib.svg?v=160" alt="Contribution log" width="100%" />
+  <img src="contrib.svg?v=161" alt="Contribution log" width="100%" />
 </div>
 
-Updated 2026-12-14 14:10 UTC <!--STATS_UPDATED-->
+Updated 2026-12-15 11:28 UTC <!--STATS_UPDATED-->
 
 Most of that lives in private repos and client work. The public graph is not the map.
 
